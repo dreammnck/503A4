@@ -1,0 +1,14 @@
+# ignore all node_modules
+node_modules/*
+
+# ignore config file
+config/config.env
+
+# autograding artifacts
+grade.json
+grade.md
+newman-report.json
+
+# course materials & local test collection
+Chapter06_REST_API_n_JSON_n_API_testing-336264-17850549322961.pdf
+assignment4_testcase.json
